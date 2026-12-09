@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "author": "Nisa Muziyawati",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 38.4, "left": -91.16, "attrs": {} },
+    { "type": "wokwi-servo", "id": "servo1", "top": 36.4, "left": 105.6, "attrs": {} },
+    { "type": "wokwi-servo", "id": "servo2", "top": -50, "left": 105.6, "attrs": {} },
+    { "type": "wokwi-servo", "id": "servo3", "top": 122.8, "left": 105.6, "attrs": {} },
+    { "type": "wokwi-servo", "id": "servo4", "top": 209.2, "left": 105.6, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 83,
+      "left": -259.2,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    { "type": "wokwi-slide-switch", "id": "sw1", "top": 177.2, "left": -217.7, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:D26", "servo4:PWM", "blue", [ "h-38.64", "v138.8" ] ],
+    [ "servo4:GND", "esp:GND.1", "black", [ "h-67.2", "v-71.8" ] ],
+    [ "esp:D27", "servo3:PWM", "green", [ "h-57.84", "v158", "h211.2", "v-115.4" ] ],
+    [ "esp:GND.1", "servo3:GND", "black", [ "h47.46", "v-14.6" ] ],
+    [ "servo1:PWM", "esp:D14", "gold", [ "h-48", "v-76.6", "h-172.8", "v129.6" ] ],
+    [ "servo1:GND", "esp:GND.1", "black", [ "h-57.6", "v101" ] ],
+    [ "servo2:PWM", "esp:D13", "orange", [ "h-259.2", "v158.9" ] ],
+    [ "servo2:GND", "esp:GND.1", "black", [ "h-76.8", "v187.4" ] ],
+    [ "btn1:2.r", "esp:GND.2", "green", [ "h29", "v72.4" ] ],
+    [ "btn1:1.r", "esp:D32", "green", [ "h29", "v14.6" ] ],
+    [ "sw1:1", "esp:D33", "green", [ "v28.8", "h105.6", "v-119.9" ] ],
+    [ "sw1:2", "esp:GND.2", "green", [ "v19.2", "h105.7", "v-43" ] ]
+  ],
+  "dependencies": {},
+  "serialMonitor": {
+    "display": "always"
+  }
+}
